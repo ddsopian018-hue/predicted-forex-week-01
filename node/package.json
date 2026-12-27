@@ -1,0 +1,1 @@
+{"description":"Trend-gated, small-slice forex bot for predicted.gg (predicted-forex-week-01). Node standard library only.","engines":{"node":">=22"},"name":"northstar-carry-ballast","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","once":"ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
